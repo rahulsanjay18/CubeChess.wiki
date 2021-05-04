@@ -1,11 +1,20 @@
-## Shapes:
+## Pieces:
+* [Pawn](cubePawn)
 
-* [cube](Cube)
-* icosahedron
-* dodecahedron
-* tetrahedron
-* octahedron
-* [Truncated Octahedron](Truncated-Octahedron)
-* hexarhombic dodecahedron
-* rhombic dodecahedron
-* hexagonal prism
+* [Knight](cubeKnight)
+
+* [Bishop](cubeBishop)
+
+* [Rook](cubeRook)
+
+* [Priest](cubePriest)(may be removed/name changed later)
+
+* [Paladin](cubePaladin) (may be removed/name changed later)
+
+* [Warrior](cubeWarrior)
+
+* [Queen](cubeQueen)
+
+* [King](cubeKing)
+
+
